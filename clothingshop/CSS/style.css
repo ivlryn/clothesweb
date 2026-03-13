@@ -1,0 +1,19 @@
+body {
+    background-color: #f8f9fa; /* Light gray background */
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover; /* Fit images in cards */
+}
+.img-fluid {
+    max-height: 400px; /* Limit product image size */
+    object-fit: cover;
+}
+.btn-primary {
+    background-color: #ff6f61; /* Coral button color */
+    border-color: #ff6f61;
+}
+h1 {
+    color: #333;
+    font-weight: bold;
+}
